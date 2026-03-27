@@ -5,7 +5,7 @@ import { useScroll } from 'framer-motion';
 import { SplitText } from './SplitText';
 
 export default function AboutSection() {
-    const container = useRef(null);
+    const container = useRef<HTMLElement>(null);
     const { scrollYProgress } = useScroll({
         target: container,
         offset: ["start 0.9", "end 0.5"]

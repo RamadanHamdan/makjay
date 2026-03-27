@@ -1,10 +1,10 @@
 'use client';
 
 import React from 'react';
-import { motion, useScroll, useTransform, MotionValue } from 'framer-motion';
+import { motion, useTransform, MotionValue } from 'framer-motion';
 
 export function SplitText({ children, progress }: { children: string; progress: MotionValue<number> }) {
-    const words = children.split(" ");
+    const words = children.trim().split(/\s+/);
     return (
         <span className="flex flex-wrap gap-x-[0.25em] justify-center">
             {words.map((word, i) => {
